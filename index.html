@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VRIXS STORE</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f0f0f;
+color:#fff;
+overflow-x:hidden;
+}
+
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+url("https://images.alphacoders.com/132/1328397.jpeg") center/cover;
+z-index:-2;
+}
+
+body::after{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background:rgba(0,255,120,.08);
+z-index:-1;
+}
+
+.container{
+width:90%;
+max-width:950px;
+margin:40px auto;
+}
+
+.card{
+background:rgba(30,30,30,.88);
+border:2px solid #33ff99;
+border-radius:20px;
+padding:30px;
+backdrop-filter:blur(12px);
+box-shadow:0 0 30px #33ff9960;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+.logo{
+font-size:42px;
+font-weight:bold;
+color:#33ff99;
+text-align:center;
+text-shadow:0 0 20px #33ff99;
+}
+
+.sub{
+text-align:center;
+margin-top:8px;
+color:#ddd;
+}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+margin-top:30px;
+}
+
+.item{
+background:#1b1b1b;
+border:1px solid #33ff99;
+border-radius:15px;
+padding:20px;
+text-align:center;
+font-size:18px;
+font-weight:bold;
+transition:.3s;
+cursor:pointer;
+}
+
+.item:hover{
+background:#33ff99;
+color:#000;
+transform:scale(1.05);
+box-shadow:0 0 20px #33ff99;
+}
+
+.info{
+margin-top:30px;
+background:#171717;
+padding:20px;
+border-radius:15px;
+border-left:5px solid #33ff99;
+line-height:30px;
+}
+
+.order{
+margin-top:30px;
+text-align:center;
+}
+
+.order p{
+font-size:18px;
+margin-bottom:20px;
+color:#eee;
+}
+
+.btn{
+display:inline-block;
+padding:15px 40px;
+background:#33ff99;
+color:#000;
+text-decoration:none;
+font-weight:bold;
+border-radius:50px;
+transition:.3s;
+font-size:18px;
+}
+
+.btn:hover{
+background:#fff;
+transform:scale(1.08);
+box-shadow:0 0 20px #33ff99;
+}
+
+.footer{
+margin-top:30px;
+text-align:center;
+color:#bbb;
+font-size:14px;
+}
+
+@media(max-width:600px){
+
+.logo{
+font-size:32px;
+}
+
+.item{
+font-size:16px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="logo">
+VRIXS STORE
+</div>
+
+<div class="sub">
+DIGITAL PRODUCT MARKET
+</div>
+
+<div class="menu">
+
+<div class="item">
+🟢 BUY PANEL LEGAL
+</div>
+
+<div class="item">
+📱 BUY NOKOS
+</div>
+
+<div class="item">
+🦏 BUY FILE BADAK
+</div>
+
+<div class="item">
+👑 BUY RESELLER PANEL LEGAL
+</div>
+
+<div class="item">
+🤖 BUY BOT NOKOS CHAT
+</div>
+
+<div class="item">
+💻 BUY SC UBOT
+</div>
+
+</div>
+
+<div class="info">
+<h2 style="color:#33ff99;">INFORMASI</h2>
+<br>
+✔ Fast Response<br>
+✔ Aman & Terpercaya<br>
+✔ Proses Cepat<br>
+✔ Harga Bersahabat<br>
+✔ Support Setelah Pembelian
+</div>
+
+<div class="order">
+
+<p>
+Jika sudah memilih produk yang ingin dibeli,
+silakan tekan tombol <b>ADMIN TELE</b> di bawah
+untuk melakukan pemesanan.
+</p>
+
+<a class="btn" href="https://t.me/Vixsstore" target="_blank">
+📩 ADMIN TELE : @Vixsstore
+</a>
+
+</div>
+
+<div class="footer">
+© 2026 VRIXS STORE<br>
+Thank You For Visiting
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
